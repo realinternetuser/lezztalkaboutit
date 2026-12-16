@@ -2,75 +2,146 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>lezztalkaboutit — Netlify Project</title>
-  <link rel="stylesheet" href="style.css">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>lezztalkaboutit</title>
+  <meta name="description" content="seattle affordable lesbian and queer events">
+  <meta property="og:title" content="lezztalkaboutit">
+  <meta property="og:description" content="seattle affordable lesbian and queer events">
 </head>
 <body>
-  <main>
-    <h1>lezztalkaboutit — Netlify Project</h1>
+  <div class="lza">
+    <header class="lza-header">
+      <img
+        class="lza-logo"
+        src="https://silex-lezztalkaboutit-70b740.gitlab.io/assets/logo.png"
+        alt="Lezztalkaboutit logo"
+      >
 
-    <p>
-      A lightweight, static landing page for lezztalkaboutit, a Seattle-based
-      community events project. The site introduces the organization and its
-      founder, links to social channels and ticketing, and highlights press
-      and event features.
-    </p>
+      <p class="lza-brand">lezztalkaboutit</p>
 
-    <h2>Tech</h2>
-    <ul>
-      <li>HTML and CSS</li>
-      <li>No build step or server-side code required</li>
-      <li>Intended for deployment on Netlify as a static site</li>
-    </ul>
+      <div class="lza-socials">
+        <a
+          href="https://www.instagram.com/lezztalkaboutit/"
+          target="_blank"
+          rel="noopener"
+          aria-label="Instagram"
+        >
+          <img src="https://cdn-icons-png.flaticon.com/128/1384/1384031.png" alt="">
+        </a>
 
-    <h2>Local preview</h2>
-    <p>
-      Open <code>index.html</code> in a browser, or run a local static server
-      from the project folder. The site should work without installing
-      dependencies.
-    </p>
+        <a
+          href="https://www.tiktok.com/@lezztalkabout1t"
+          target="_blank"
+          rel="noopener"
+          aria-label="TikTok"
+        >
+          <img src="https://cdn-icons-png.flaticon.com/128/3046/3046120.png" alt="">
+        </a>
+      </div>
+    </header>
 
-    <h2>Deploying to Netlify</h2>
-    <ol>
-      <li>Put the finished site files in a project folder, with <code>index.html</code> at the folder root.</li>
-      <li>In Netlify, create or select a site and deploy the project folder, or connect its Git repository.</li>
-      <li>Leave the build command blank. Set the publish directory to the folder containing <code>index.html</code>—often <code>.</code> for a repository-root site.</li>
-      <li>After deployment, check the page on desktop and mobile, and test every external link.</li>
-    </ol>
+    <main>
+      <section class="lza-section" id="tickets">
+        <div class="lza-ticket">
+          <p>
+            We use Venmo to keep ticket purchases simple and help us offer fair,
+            accessible ticket prices.
+          </p>
 
-    <h2>Before launch</h2>
-    <ul>
-      <li>Confirm the current ticketing process and replace any outdated payment or event links. Each event may have its own Partiful URL.</li>
-      <li>Verify the founder bio, pronouns, names, dates, press titles, and featured links with Alise.</li>
-      <li>Confirm permission and ownership for the logo, photos, icons, and other assets. Prefer local, project-owned assets where practical.</li>
-      <li>Add event, contact, merch, and collaboration links only after Alise confirms what should be public.</li>
-      <li>Check image alt text, keyboard navigation, readable contrast, and mobile layout.</li>
-      <li>Remove draft or private material, including any unreleased “secret page,” before publishing.</li>
-    </ul>
+          <a
+            class="lza-ticket-button"
+            href="https://venmo.com/u/ali-garcia234"
+            target="_blank"
+            rel="noopener"
+          >
+            tickets
+          </a>
 
-    <h2>Updating the site</h2>
-    <p>
-      This is a static site: text, links, and styling are edited in the project
-      files and redeployed. No database or backend is included. Keep a copy of
-      the source files and make changes through the project repository or
-      Netlify’s chosen deployment workflow.
-    </p>
+          <p>
+            In the payment note, <em>include the keyword shown on the event flyer</em>
+            so we can track your purchase. Your completed Venmo transaction serves
+            as your ticket.
+          </p>
+        </div>
+      </section>
 
-    <h2>Ownership and access</h2>
-    <p>
-      Use GitHub repository access or Netlify’s supported ownership and team
-      controls to give Alise control of the project. Never request or share
-      account passwords, access tokens, or other login credentials; use
-      platform invitations and permissions instead.
-    </p>
+      <section class="lza-section lza-about" id="about">
+        <h1>about</h1>
 
-    <h2>Project note</h2>
-    <p>
-      The design direction is a simple, archival-feeling landing page that
-      gives visitors a clear path to learn about lezztalkaboutit, find featured
-      coverage, follow its social accounts, and reach current event tickets.
-    </p>
-  </main>
+        <p>
+          Lezztalkaboutit was started by Seattle-raised
+          <a
+            href="https://www.instagram.com/alisegarc/"
+            target="_blank"
+            rel="noopener"
+          >Alise Garcia</a>
+          to help lesbian and queer people find community and connect.
+        </p>
+
+        <p>
+          After finding it difficult to connect with community when she returned
+          to Seattle from NYC, Alise wanted to create welcoming gatherings where
+          people can meet, make friends, and feel comfortable showing up as themselves.
+        </p>
+
+        <p>
+          From meetups and art gatherings to queer nights and community events,
+          Lezztalkaboutit is about making connection happen, one gathering at a time.
+        </p>
+      </section>
+
+      <section class="lza-section" id="featured">
+        <h2>featured</h2>
+
+        <a
+          class="lza-card"
+          href="https://evergreenecho.org/echo/alisegarcialezztalkaboutit"
+          target="_blank"
+          rel="noopener"
+        >
+          <strong>The Evergreen Echo</strong>
+          <br>
+          “Queer Up-and-Comer Alise Garcia Chats Lezztalkaboutit’s Accessible Events”
+          <br>
+          <span class="lza-card-description">
+            An interview with Alise about the inspiration behind Lezztalkaboutit,
+            building community, and creating welcoming events.
+          </span>
+        </a>
+
+        <a
+          class="lza-card"
+          href="https://www.sgn.org/story/158178"
+          target="_blank"
+          rel="noopener"
+        >
+          <strong>Seattle Gay News</strong>
+          <br>
+          “Better than the boys?: Lesbians hold their own ‘performative’ competition”
+          <br>
+          <span class="lza-card-description">
+            Coverage of the Performative Lesbian Contest organized and hosted by
+            Alise Garcia.
+          </span>
+        </a>
+
+        <a
+          class="lza-card"
+          href="https://www.sgn.org/story/166396"
+          target="_blank"
+          rel="noopener"
+        >
+          <strong>Seattle Gay News</strong>
+          <br>
+          “Sapphics build their own underground boxing at ‘Lesbian Fight Night’”
+          <br>
+          <span class="lza-card-description">
+            A feature on Lesbian Fight Night, co-organized by Ali Garcia of
+            Lezztalkaboutit and Alex Carter of Cappy’s Boxing Gym.
+          </span>
+        </a>
+      </section>
+    </main>
+  </div>
 </body>
 </html>
