@@ -1,3 +1,4 @@
+```css
 * {
   box-sizing: border-box;
 }
@@ -9,9 +10,10 @@ body {
   padding: 32px 20px;
   background: #fff;
   color: #1d1d1f;
-  font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "SF Pro Text",
-    sans-serif;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+    Helvetica, Arial, sans-serif;
   font-size: 16px;
+  font-weight: 600;
   line-height: 1.65;
   text-align: center;
 }
@@ -29,15 +31,15 @@ main {
 }
 
 .lza-logo {
-  display: block;
-  width: 120px;
-  height: 120px;
+  width: 140px;
+  height: 140px;
   object-fit: contain;
 }
 
 .lza-brand {
   margin: 0;
   font-size: clamp(2rem, 9vw, 3rem);
+  font-style: italic;
   font-weight: 700;
   line-height: 1.1;
 }
@@ -115,19 +117,38 @@ p {
 }
 
 .lza-ticket-button {
-  display: inline-block;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
   margin: 8px 0 16px;
-  padding: 10px 24px;
-  border: 1px solid #1d1d1f;
-  border-radius: 8px;
-  background: #1d1d1f;
-  color: #fff;
-  font-weight: 600;
+  padding: 10px 28px;
+  border: 1px solid rgba(29, 29, 31, 0.16);
+  border-radius: 12px;
+  background: linear-gradient(
+    100deg,
+    #ffd7d7,
+    #ffe3c2,
+    #fff2bd,
+    #d9f2d6,
+    #d6ebff,
+    #e8dcff
+  );
+  box-shadow: 0 2px 5px rgba(29, 29, 31, 0.12);
+  color: #1d1d1f;
+  font: inherit;
+  font-weight: 700;
   text-decoration: none;
+  cursor: pointer;
+  transition: box-shadow 0.15s ease, filter 0.15s ease;
 }
 
 .lza-ticket-button:hover {
-  background: #444;
+  box-shadow: 0 5px 14px rgba(29, 29, 31, 0.2);
+  filter: saturate(1.2);
+}
+
+.lza-ticket-button:active {
+  box-shadow: 0 2px 7px rgba(29, 29, 31, 0.16);
 }
 
 .lza-card {
@@ -139,12 +160,14 @@ p {
   color: inherit;
   text-align: center;
   text-decoration: none;
-  transition: filter 0.2s ease, border-color 0.2s ease;
+  box-shadow: 0 2px 5px rgba(29, 29, 31, 0.08);
+  transition: box-shadow 0.2s ease, filter 0.2s ease, border-color 0.2s ease;
 }
 
 .lza-card:hover {
   border-color: #ccc;
-  filter: saturate(1.4);
+  box-shadow: 0 5px 14px rgba(29, 29, 31, 0.16);
+  filter: saturate(1.2);
 }
 
 .lza-card-description {
@@ -219,6 +242,25 @@ a:focus-visible {
   outline-offset: 4px;
 }
 
+.lza-founder-image {
+  display: block;
+  width: 100%;
+  max-width: 250px;
+  height: auto;
+  margin: 32px auto 0;
+}
+
+.lza-footer {
+  margin-top: 100px;
+  padding: 16px 0 8px;
+  color: #999;
+  font-size: 0.85rem;
+}
+
+.lza-footer a {
+  color: inherit;
+}
+
 @media (max-width: 390px) {
   body {
     padding: 24px 18px;
@@ -232,3 +274,4 @@ a:focus-visible {
     margin-top: 0;
   }
 }
+```
