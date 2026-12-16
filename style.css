@@ -244,10 +244,9 @@ a:focus-visible {
 
 .lza-founder-image {
   display: block;
-  width: 100%;
-  max-width: 250px;
+  width: min(100%, 340px);
   height: auto;
-  margin: 32px auto 0;
+  margin: 2rem auto 0;
 }
 
 .lza-footer {
