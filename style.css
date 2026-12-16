@@ -100,10 +100,6 @@ p {
 #about h1,
 #about h2 {
   text-align: center;
-}
-
-#about h1,
-#about h2 {
   margin: 0 0 12px;
   font-size: 1.6rem;
 }
@@ -116,15 +112,14 @@ p {
   background: #f5f5f7;
 }
 
-.lza-ticket-button {
+.lza-ticket-button,
+.lza-venmo-button {
   display: inline-flex;
   align-items: center;
   justify-content: center;
   margin: 8px 0 16px;
   padding: 10px 28px;
-  border: 1px solid #15803d;
   border-radius: 12px;
-  background: #16a34a;
   box-shadow: 0 2px 5px rgba(29, 29, 31, 0.14);
   color: #fff;
   font: inherit;
@@ -135,14 +130,42 @@ p {
     box-shadow 0.15s ease;
 }
 
+.lza-ticket-button:hover,
+.lza-venmo-button:hover {
+  box-shadow: 0 5px 14px rgba(29, 29, 31, 0.2);
+}
+
+.lza-ticket-button:active,
+.lza-venmo-button:active {
+  box-shadow: 0 2px 7px rgba(29, 29, 31, 0.16);
+}
+
+.lza-ticket-button {
+  border: 1px solid #15803d;
+  background: #16a34a;
+}
+
 .lza-ticket-button:hover {
   border-color: #166534;
   background: #15803d;
-  box-shadow: 0 5px 14px rgba(29, 29, 31, 0.2);
 }
 
 .lza-ticket-button:active {
   border-color: #14532d;
   background: #166534;
-  box-shadow: 0 2px 7px rgba(29, 29, 31, 0.16);
+}
+
+.lza-venmo-button {
+  border: 1px solid #0070ba;
+  background: #008cff;
+}
+
+.lza-venmo-button:hover {
+  border-color: #005c99;
+  background: #0074d9;
+}
+
+.lza-venmo-button:active {
+  border-color: #004777;
+  background: #0066bd;
 }
