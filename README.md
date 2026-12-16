@@ -1,6 +1,6 @@
 # Lezztalkaboutit
 
-A project by Gigi.
+project by Gigi.
 
 ## Credits
 
