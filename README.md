@@ -1,8 +1,11 @@
-// lezztalkaboutit
-// by gigi
+# Lezztalkaboutit
 
-// designed on codepen
-// event-data-base through google
-// hosted by githubpages
+A project by Gigi.
 
-// <3
+## Credits
+
+- Designed on CodePen
+- Event database through Google
+- Hosted on GitHub Pages
+
+<3
