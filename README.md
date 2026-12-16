@@ -1,8 +1,8 @@
-# lezztalkaboutit
-by gigi
+// lezztalkaboutit
+// by gigi
 
-designed on codepen
-event-data-base through google
-hosted by githubpages
+// designed on codepen
+// event-data-base through google
+// hosted by githubpages
 
-<3
+// <3
